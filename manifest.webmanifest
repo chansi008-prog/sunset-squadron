@@ -1,0 +1,17 @@
+{
+  "name": "노을 편대",
+  "short_name": "노을 편대",
+  "description": "노을 진 구름 위의 3D 공중전과 공중 레이싱",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#2b2438",
+  "theme_color": "#2b2438",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
